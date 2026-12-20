@@ -1,0 +1,6 @@
+{
+  "name": "Redline",
+  "description": "Multiplayer 3D typing car racing game with live leaderboards, customizable cars, RPM-linked word engine, and streak power-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
